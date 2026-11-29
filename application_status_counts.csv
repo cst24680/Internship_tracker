@@ -1,0 +1,33 @@
+company_name,status,application_count
+TCS,Applied,34
+TCS,Interview Scheduled,12
+TCS,Selected,7
+TCS,Rejected,11
+Infosys,Applied,29
+Infosys,Interview Scheduled,10
+Infosys,Selected,5
+Infosys,Rejected,8
+Cognizant,Applied,26
+Cognizant,Interview Scheduled,8
+Cognizant,Selected,4
+Cognizant,Rejected,9
+Ola Electric,Applied,18
+Ola Electric,Interview Scheduled,6
+Ola Electric,Selected,3
+Ola Electric,Rejected,5
+Wipro,Applied,31
+Wipro,Interview Scheduled,9
+Wipro,Selected,6
+Wipro,Rejected,13
+Accenture,Applied,24
+Accenture,Interview Scheduled,7
+Accenture,Selected,5
+Accenture,Rejected,8
+Deloitte,Applied,21
+Deloitte,Interview Scheduled,6
+Deloitte,Selected,4
+Deloitte,Rejected,7
+IBM,Applied,23
+IBM,Interview Scheduled,8
+IBM,Selected,5
+IBM,Rejected,6
